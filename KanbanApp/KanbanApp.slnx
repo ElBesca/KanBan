@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="KanbanApp.Dades/KanbanApp.Dades.csproj" />
+  <Project Path="KanbanApp.Model/KanbanApp.Model.csproj" />
+  <Project Path="KanbanApp/KanbanApp.csproj" />
+</Solution>
