@@ -3,24 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\kanbanapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\kanbanapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\kanbanapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\kanbanapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A1CEBE4E-8CAA-8369-6A77-DC3C680FB5AD}|KanbanApp.Dades\\KanbanApp.Dades.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp.dades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1CEBE4E-8CAA-8369-6A77-DC3C680FB5AD}|KanbanApp.Dades\\KanbanApp.Dades.csproj|solutionrelative:kanbanapp.dades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E6C0207-4819-4E0A-A2DE-906967A93A56}|KanbanApp.Dades\\KanbanApp.Dades.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp.dades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E6C0207-4819-4E0A-A2DE-906967A93A56}|KanbanApp.Dades\\KanbanApp.Dades.csproj|solutionrelative:kanbanapp.dades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A0F1B049-AD94-34C8-D3E6-B1AE7473DEAB}|KanbanApp.Model\\KanbanApp.Model.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0F1B049-AD94-34C8-D3E6-B1AE7473DEAB}|KanbanApp.Model\\KanbanApp.Model.csproj|solutionrelative:kanbanapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A1961C3D-D847-4101-B2F7-082CB926B1E9}|KanbanApp.Model\\KanbanApp.Model.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1961C3D-D847-4101-B2F7-082CB926B1E9}|KanbanApp.Model\\KanbanApp.Model.csproj|solutionrelative:kanbanapp.model\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{0AB706F4-A984-488E-90C1-D31DB46822EA}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|c:\\users\\qgari\\source\\repos\\kanbanapp\\kanbanapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10B699C8-9744-01B6-AE38-5FF58AE0DE45}|KanbanApp\\KanbanApp.csproj|solutionrelative:kanbanapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -43,7 +43,7 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "KanbanApp",
+              "Title": "KanbanApp.csproj",
               "DocumentMoniker": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp\\KanbanApp.csproj",
               "RelativeDocumentMoniker": "KanbanApp\\KanbanApp.csproj",
               "ToolTip": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp\\KanbanApp.csproj",
@@ -55,7 +55,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp.Dades\\Class1.cs",
               "RelativeDocumentMoniker": "KanbanApp.Dades\\Class1.cs",
@@ -63,12 +63,11 @@
               "RelativeToolTip": "KanbanApp.Dades\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:18:49.343Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T16:18:49.343Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp.Model\\Class1.cs",
               "RelativeDocumentMoniker": "KanbanApp.Model\\Class1.cs",
@@ -76,24 +75,22 @@
               "RelativeToolTip": "KanbanApp.Model\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:18:17.012Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T16:18:17.012Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp\\MainWindow.xaml",
               "RelativeDocumentMoniker": "KanbanApp\\MainWindow.xaml",
               "ToolTip": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp\\MainWindow.xaml",
               "RelativeToolTip": "KanbanApp\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-11-24T16:13:28.597Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T16:13:28.597Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\qgari\\source\\repos\\KanbanApp\\KanbanApp\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "KanbanApp\\MainWindow.xaml.cs",
@@ -101,8 +98,7 @@
               "RelativeToolTip": "KanbanApp\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T16:13:24.979Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T16:13:24.979Z"
             }
           ]
         }
